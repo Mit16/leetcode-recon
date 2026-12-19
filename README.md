@@ -26,6 +26,7 @@ This repo isn’t for bragging — it’s for understanding.
 | [0033-search-in-rotated-sorted-array](https://github.com/Mit16/leetcode-recon/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Mit16/leetcode-recon/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/Mit16/leetcode-recon/tree/master/0036-valid-sudoku) |
+| [0039-combination-sum](https://github.com/Mit16/leetcode-recon/tree/master/0039-combination-sum) |
 | [0053-maximum-subarray](https://github.com/Mit16/leetcode-recon/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/Mit16/leetcode-recon/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Mit16/leetcode-recon/tree/master/0075-sort-colors) |
@@ -239,6 +240,7 @@ This repo isn’t for bragging — it’s for understanding.
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Mit16/leetcode-recon/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Mit16/leetcode-recon/tree/master/0022-generate-parentheses) |
+| [0039-combination-sum](https://github.com/Mit16/leetcode-recon/tree/master/0039-combination-sum) |
 ## Newton's Method
 |  |
 | ------- |
