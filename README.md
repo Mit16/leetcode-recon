@@ -85,6 +85,7 @@ This repo isn’t for bragging — it’s for understanding.
 | ------- |
 | [0002-add-two-numbers](https://github.com/Mit16/leetcode-recon/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Mit16/leetcode-recon/tree/master/0007-reverse-integer) |
+| [0043-multiply-strings](https://github.com/Mit16/leetcode-recon/tree/master/0043-multiply-strings) |
 | [0069-sqrtx](https://github.com/Mit16/leetcode-recon/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Mit16/leetcode-recon/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Mit16/leetcode-recon/tree/master/0202-happy-number) |
@@ -135,6 +136,7 @@ This repo isn’t for bragging — it’s for understanding.
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Mit16/leetcode-recon/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/Mit16/leetcode-recon/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Mit16/leetcode-recon/tree/master/0022-generate-parentheses) |
+| [0043-multiply-strings](https://github.com/Mit16/leetcode-recon/tree/master/0043-multiply-strings) |
 | [0125-valid-palindrome](https://github.com/Mit16/leetcode-recon/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Mit16/leetcode-recon/tree/master/0242-valid-anagram) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Mit16/leetcode-recon/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -247,4 +249,8 @@ This repo isn’t for bragging — it’s for understanding.
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Mit16/leetcode-recon/tree/master/0069-sqrtx) |
+## Simulation
+|  |
+| ------- |
+| [0043-multiply-strings](https://github.com/Mit16/leetcode-recon/tree/master/0043-multiply-strings) |
 <!---LeetCode Topics End-->
